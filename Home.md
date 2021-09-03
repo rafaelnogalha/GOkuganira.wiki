@@ -1,1 +1,1 @@
-Welcome to the GOkuganira wiki!
+Welcome to the GOkuganira ou DialoGO! wiki!
